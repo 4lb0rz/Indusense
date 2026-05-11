@@ -1,0 +1,47 @@
+{
+  "sensor_type": "pressure",
+  "generation_time": "2026-05-11T15:16:52.886805",
+  "data_quality_metrics": {
+    "original_rows": 65529,
+    "golden_rows": 65398,
+    "data_retained_percentage": 99.8000885104305,
+    "issues_found_count": 262
+  },
+  "duplicates": {
+    "count": 262,
+    "percentage": 0.39982297913900716,
+    "description": "Exact row duplicates that were removed"
+  },
+  "out_of_range_values": {
+    "count": 0,
+    "percentage": 0.0,
+    "description": "Values outside valid range {'min': 0, 'max': 500, 'unit': 'bar'}"
+  },
+  "statistical_anomalies": {
+    "count": 0,
+    "percentage": 0.0,
+    "description": "Values detected as outliers using IQR method"
+  },
+  "missing_values": {
+    "total_rows": 65398,
+    "completely_null_rows": 0,
+    "partially_null_rows": 0,
+    "null_per_column": {
+      "machine_id": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "timestamp": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "pressure_bar": {
+        "count": 0,
+        "percentage": 0.0
+      }
+    }
+  },
+  "recommendations": [
+    "Data quality is good. Proceed with golden dataset."
+  ]
+}

@@ -1,0 +1,121 @@
+<mxfile host="65bd71144e">
+    <diagram id="ER_diagram" name="Database Schema">
+        <mxGraphModel dx="837" dy="594" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="machine_table" value="machine" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRowSize=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="100" width="280" height="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine_pk" value="machine_code (PK)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontStyle=1;fontSize=12;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="machine_table" vertex="1">
+                    <mxGeometry y="30" width="280" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine_col1" value="commissioning_date (DATE)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="machine_table" vertex="1">
+                    <mxGeometry y="70" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine_col2" value="max_daily_capacity (INT)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="machine_table" vertex="1">
+                    <mxGeometry y="100" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine_col3" value="model (VARCHAR 32)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="machine_table" vertex="1">
+                    <mxGeometry y="130" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine_col4" value="production_line (VARCHAR 16)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="machine_table" vertex="1">
+                    <mxGeometry y="160" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine_col5" value="location (VARCHAR 16)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="machine_table" vertex="1">
+                    <mxGeometry y="190" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine_col6" value="criticality (VARCHAR 8)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="machine_table" vertex="1">
+                    <mxGeometry y="220" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="machine_col7" value="is_active (BOOLEAN)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="machine_table" vertex="1">
+                    <mxGeometry y="250" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="sensors_table" value="sensors" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRowSize=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="100" width="280" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="sensors_pk" value="id (PK, BIGINT)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontStyle=1;fontSize=12;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="sensors_table" vertex="1">
+                    <mxGeometry y="30" width="280" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="sensors_fk" value="machine_id (FK)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontStyle=1;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="sensors_table" vertex="1">
+                    <mxGeometry y="70" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="sensors_col1" value="timestamp (DATETIME)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="sensors_table" vertex="1">
+                    <mxGeometry y="100" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="sensors_col2" value="type (VARCHAR 100)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="sensors_table" vertex="1">
+                    <mxGeometry y="130" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="sensors_col3" value="value (FLOAT)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="sensors_table" vertex="1">
+                    <mxGeometry y="160" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="sensors_note" value="Types: &#39;pressure&#39; or &#39;temperature&#39;" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=10;italic=1;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="sensors_table" vertex="1">
+                    <mxGeometry y="190" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_table" value="incidents" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRowSize=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="900" y="100" width="280" height="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_pk" value="id (PK, VARCHAR 16)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontStyle=1;fontSize=12;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="incidents_table" vertex="1">
+                    <mxGeometry y="30" width="280" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_fk" value="machine_id (FK)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontStyle=1;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="incidents_table" vertex="1">
+                    <mxGeometry y="70" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_col1" value="date (DATETIME)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="incidents_table" vertex="1">
+                    <mxGeometry y="100" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_col2" value="time (VARCHAR 10)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="incidents_table" vertex="1">
+                    <mxGeometry y="130" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_col3" value="operator_name (VARCHAR 100)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="incidents_table" vertex="1">
+                    <mxGeometry y="160" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_col4" value="severity (INT)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="incidents_table" vertex="1">
+                    <mxGeometry y="190" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_col5" value="operator_badge (VARCHAR 16)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="incidents_table" vertex="1">
+                    <mxGeometry y="220" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="incidents_col6" value="comment (VARCHAR 500)" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=11;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="incidents_table" vertex="1">
+                    <mxGeometry y="250" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_machine_sensors" value="1:N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;startArrow=ERone;strokeColor=d4d4d4;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.25;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" source="machine_table" target="sensors_table" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_machine_incidents" value="1:N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;startArrow=ERone;strokeWidth=2;exitX=1;exitY=0.75;entryX=0;entryY=0.25;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" source="machine_table" target="incidents_table" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="330" y="370"/>
+                            <mxPoint x="820" y="370"/>
+                            <mxPoint x="820" y="170"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="legend_bg" value="" style="shape=rectangle;strokeWidth=1;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="450" width="800" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend_title" value="Legend" style="text=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="460" width="100" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend_pk" value="" style="shape=partialRectangle;fillColor=ffe6e6;strokeColor=none;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="490" width="20" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend_pk_text" value="Primary Key (PK)" style="text=1;fontSize=11;align=left;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="90" y="490" width="150" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend_fk" value="" style="shape=partialRectangle;fillColor=fff4e6;strokeColor=none;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="515" width="20" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend_fk_text" value="Foreign Key (FK)" style="text=1;fontSize=11;align=left;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="90" y="515" width="150" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend_rel_text" value="Relationship Line: —————— (1 to Many)" style="text=1;fontSize=11;align=left;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="540" width="250" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="cardinality_text" value="Relationships:&#xa;• machine (1) → sensors (N): One machine has many sensor readings&#xa;• machine (1) → incidents (N): One machine has many incidents" style="text=1;fontSize=11;align=left;verticalAlign=top;labelBorderColor=none;labelBackgroundColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="460" width="450" height="80" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

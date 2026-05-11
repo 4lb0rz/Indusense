@@ -1,0 +1,47 @@
+{
+  "sensor_type": "temperature",
+  "generation_time": "2026-05-11T15:16:52.942973",
+  "data_quality_metrics": {
+    "original_rows": 66800,
+    "golden_rows": 51358,
+    "data_retained_percentage": 76.88323353293414,
+    "issues_found_count": 15510
+  },
+  "duplicates": {
+    "count": 400,
+    "percentage": 0.5988023952095809,
+    "description": "Exact row duplicates that were removed"
+  },
+  "out_of_range_values": {
+    "count": 0,
+    "percentage": 0.0,
+    "description": "Values outside valid range {'min': -50, 'max': 150, 'unit': '\u00b0C'}"
+  },
+  "statistical_anomalies": {
+    "count": 15110,
+    "percentage": 22.61976047904192,
+    "description": "Values detected as outliers using IQR method"
+  },
+  "missing_values": {
+    "total_rows": 51490,
+    "completely_null_rows": 0,
+    "partially_null_rows": 132,
+    "null_per_column": {
+      "machine_id": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "timestamp": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "temperature": {
+        "count": 132,
+        "percentage": 0.2563604583414255
+      }
+    }
+  },
+  "recommendations": [
+    "High anomaly rate (22.6%). Consider adjusting IQR sensitivity."
+  ]
+}

@@ -1,0 +1,23 @@
+DATA QUALITY SUMMARY
+======================================================================
+
+
+PRESSURE
+----------------------------------------------------------------------
+Original rows:              65529
+Golden rows:                65398
+Retention rate:             99.80%
+Total issues found:         262
+
+Recommendations:
+  - Data quality is good. Proceed with golden dataset.
+
+TEMPERATURE
+----------------------------------------------------------------------
+Original rows:              66800
+Golden rows:                51358
+Retention rate:             76.88%
+Total issues found:         15510
+
+Recommendations:
+  - High anomaly rate (22.6%). Consider adjusting IQR sensitivity.
